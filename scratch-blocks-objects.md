@@ -1,4 +1,3 @@
-# Scratch Blocks 关键对象
 我们先从 UI 上来了解 Scratch Blocks 界面的组成：
 
 <img src='https://github.com/Micircle/scratch3.0-note/blob/master/scratch-blocks/scratch-blocks.png'/>
