@@ -1,1 +1,1 @@
-Welcome to the scratch3.0-note wiki!
+跟着我一步一步了解 scratch3.0
