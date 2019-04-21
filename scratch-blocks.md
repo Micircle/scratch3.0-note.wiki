@@ -3,3 +3,4 @@
 下面是我对 Scratch Blocks 的一些理解和使用。
 
 - [简单介绍 scratch blocks 的关键对象](./scratch-blocks-objects)
+- [了解积木块 Block](./scratch-blocks-block)
